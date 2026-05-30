@@ -1,0 +1,18 @@
+# Obsidian workspace (个人布局，不共享)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian trash
+.trash/
+
+# Claude / OMC 临时文件
+.omc/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.bak
